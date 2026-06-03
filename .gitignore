@@ -1,0 +1,6 @@
+# Keep this repo focused on curated ROM snapshots and notes.
+*
+!/.gitignore
+!/README.md
+!/roms/
+!/roms/test_rom_xm3_keepinit_reencoded.bin
